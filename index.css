@@ -1,0 +1,152 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'karla', sans-serif;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-container {
+    height: 137px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 25px;
+    background-color: #1F2440;
+    color: #FFD166;
+}
+
+.Tonight-header {
+    margin: 0;
+    font-size: 16px;
+}
+
+.movie-picker-header {
+    margin: 0;
+    font-size: 42px;
+}
+
+h3 {
+    font-size: 22px;
+    text-align: center;
+    margin: 25px;
+}
+
+.checkbox-container {
+    display: flex;
+    gap: 7px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.pick-for-me {
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    color: #FFD166;
+    padding: 16px 36px;
+    background-color: #1F2440;
+    margin: 0 auto;
+}
+
+.modal {
+    position: fixed;
+    display: none;
+    inset: 0;
+    margin: auto;
+    width: 400px;
+    height: 600px;
+    background-color: #FFF8E6;
+    border-radius: 10px;
+}
+
+.modal-close-btn {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top: 10px;
+    right: 10px;
+    color: #1F2440;
+    border: 2px solid #1F2440;
+    background-color: transparent;
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.modal-close-btn:hover {
+    background-color: #1F2440;
+    color: #FFF8E6;
+}
+
+.genres-radio-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.genre-radio {
+    display: flex;
+    justify-content: space-between;
+    width: 262px;
+    border: 1px solid #B9BBC4;
+    padding: 10px 10px;
+}
+
+.genre-radio:first-child {
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.genre-radio:last-child {
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.genre-radio.genre-radio:not(:first-child) {
+    border-top: none;
+}
+
+.highlight {
+    background-color: #FFF3D1;
+    accent-color: #8a5700;
+    color: #8a5700;
+}
+
+.movie-img {
+    position: absolute;
+    inset: 0;
+    width: 340px;
+    height: 420px;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+
+.movie-title {
+    position: absolute;
+    inset: 0;
+    margin: 497px auto;
+    width: fit-content;
+    font-size: 26px;
+}
+
+.movie-genre {
+    position: absolute;
+    inset: 0;
+    margin: 540px auto;
+    width: fit-content;
+    font-size: 16px;
+}

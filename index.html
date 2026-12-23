@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <!-- basic meta -->
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Movie Picker</title>
+
+		<!-- SEO -->
+		<meta name="description" content="Movie Picker: choose a genre and get a random movie or series suggestion. Filter by series only. Built with HTML, CSS and JavaScript.">
+		<meta name="keywords" content="movie picker, series picker, random movie, movie genres, what to watch, array filter, event listeners, HTML CSS JavaScript project">
+		<meta name="author" content="Mohammad Al Sukkar">
+
+		<!-- open graph -->
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Movie Picker: Find Something to Watch">
+		<meta property="og:description" content="Pick a genre and get a random movie or series. Optionally show series only.">
+		<meta property="og:url" content="https://movie-picker.com">
+
+		<!-- styles -->
+		<link rel="stylesheet" href="./index.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div class="header-container">
+                <p class="Tonight-header">Tonight's...</p>
+                <h1 class="movie-picker-header">Movie Picker</h1>
+            </div>
+        </header>
+        <main>
+            <h3>What are you in the mood for?</h3>
+            <div class="genres-radio-container"></div>
+            <div class="checkbox-container">
+                <label for="checkbox-input">Series only</label>
+                <input type="checkbox" id="checkbox-input">
+            </div>
+            <button class="pick-for-me">Pick for me</button>
+        </main>
+        <div class="modal">
+            <button class="modal-close-btn">X</button>
+            <div class="modal-inner"></div>
+        </div>
+        <footer></footer>
+        <script src="./index.js" type="module"></script>
+    </body>
+</html>
